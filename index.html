@@ -1,0 +1,1111 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Portfolio of Shimaa Elsayed Mansour — AI & Machine Learning Enthusiast and Computer Science Student at Higher Technological Institute (HTI), specializing in Python, Machine Learning, and Data Analysis."
+    data-i18n-meta="meta.description"
+  />
+  <meta
+    name="keywords"
+    content="Shimaa Elsayed Mansour, AI, Machine Learning, Computer Science, Python, Data Analysis, SQL, Scikit-learn, Portfolio, Egypt"
+  />
+  <meta name="author" content="Shimaa Elsayed Mansour" />
+  <meta property="og:title" content="Shimaa Elsayed Mansour | AI & Machine Learning Enthusiast" />
+  <meta
+    property="og:description"
+    content="Turning ideas into intelligent solutions through AI and Machine Learning."
+  />
+  <meta property="og:type" content="website" />
+  <title data-i18n="meta.title">Shimaa Elsayed Mansour | AI &amp; Machine Learning Enthusiast</title>
+
+  <!-- Inline SVG Favicon (prevents 404 requests) -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23713B4B'/%3E%3Cstop offset='100%25' stop-color='%23A65F70'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23F7EEE5' font-family='sans-serif' font-weight='700' font-size='26'%3ESM%3C/text%3E%3C/svg%3E"
+  />
+
+  <!-- Google Fonts: Plus Jakarta Sans & Space Grotesk (EN) + Cairo (AR) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <!-- Skip Link for Accessibility -->
+  <a class="skip-link" href="#main-content" data-i18n="a11y.skipToContent">Skip to main content</a>
+
+  <!-- Ambient Animated Background & Mouse Glow -->
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="bg-gradient-mesh"></div>
+    <canvas id="particles-canvas"></canvas>
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-orb orb-3"></div>
+    <div class="geo-shape geo-1"></div>
+    <div class="geo-shape geo-2"></div>
+    <div id="mouse-glow" class="mouse-glow"></div>
+  </div>
+
+  <!-- Custom Desktop Cursor Indicator -->
+  <div id="cursor-ring" class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- Sticky Responsive Navigation Bar -->
+  <header class="site-header" id="site-header">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="#home" class="brand" aria-label="Shimaa Elsayed Mansour Home">
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span class="brand-text" data-i18n="nav.brand">Shimaa Mansour</span>
+      </a>
+
+      <div class="nav-backdrop" id="nav-backdrop" aria-hidden="true"></div>
+
+      <ul class="nav-links" id="nav-menu" role="menubar">
+        <li role="none"><a role="menuitem" class="nav-link active" href="#home" data-i18n="nav.home">Home</a></li>
+        <li role="none"><a role="menuitem" class="nav-link" href="#about" data-i18n="nav.about">About</a></li>
+        <li role="none"><a role="menuitem" class="nav-link" href="#education" data-i18n="nav.education">Education</a></li>
+        <li role="none"><a role="menuitem" class="nav-link" href="#experience" data-i18n="nav.experience">Experience</a></li>
+        <li role="none"><a role="menuitem" class="nav-link" href="#skills" data-i18n="nav.skills">Skills</a></li>
+        <li role="none"><a role="menuitem" class="nav-link" href="#projects" data-i18n="nav.projects">Projects</a></li>
+        <li role="none"><a role="menuitem" class="nav-link" href="#services" data-i18n="nav.services">Services</a></li>
+        <li role="none"><a role="menuitem" class="nav-link" href="#feedback" data-i18n="nav.feedback">Feedback</a></li>
+        <li role="none"><a role="menuitem" class="nav-link" href="#contact" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <!-- Language Switcher (EN / AR) -->
+        <button
+          type="button"
+          id="lang-toggle"
+          class="icon-pill-btn"
+          aria-label="Switch language to Arabic"
+          title="Switch Language"
+        >
+          <svg class="btn-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <path d="M2 12h20"></path>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+          </svg>
+          <span id="lang-label">العربية</span>
+        </button>
+
+        <!-- Dark / Light Theme Switcher -->
+        <button
+          type="button"
+          id="theme-toggle"
+          class="icon-btn theme-toggle"
+          aria-label="Toggle Light and Dark Mode"
+          aria-pressed="true"
+          title="Toggle Theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <!-- Mobile Menu Toggle -->
+        <button
+          type="button"
+          id="menu-toggle"
+          class="icon-btn menu-toggle"
+          aria-label="Open Navigation Menu"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+        >
+          <span class="hamburger-lines" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </nav>
+    <div class="scroll-progress-track" aria-hidden="true">
+      <div class="scroll-progress-bar" id="scroll-progress-bar"></div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ================= HERO SECTION ================= -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal-up">
+          <p class="hero-greeting" data-i18n="hero.greeting">Hello, I’m</p>
+          <h1 class="hero-name" data-i18n="hero.name">Shimaa Elsayed Mansour</h1>
+          <p class="hero-badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.rolePrimary">AI &amp; Machine Learning Enthusiast</span>
+          </p>
+          <p class="hero-subtitle" data-i18n="hero.roleSecondary">
+            AI &amp; Machine Learning Enthusiast | Computer Science Student
+          </p>
+          <blockquote class="hero-quote" data-i18n="hero.quote">
+            “Turning ideas into intelligent solutions through AI and Machine Learning.”
+          </blockquote>
+
+          <div class="hero-cta-group">
+            <a href="#contact" class="btn btn-primary">
+              <span data-i18n="hero.btnHire">Hire Me</span>
+              <svg class="btn-svg rtl-flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+
+            <a href="#projects" class="btn btn-secondary">
+              <span data-i18n="hero.btnProjects">View Projects</span>
+            </a>
+
+            <!-- ==========================================================
+                 CV PDF FILE LOCATION:
+                 Place your actual CV PDF file at: assets/cv.pdf
+                 The Download CV button below points directly to assets/cv.pdf
+                 ========================================================== -->
+            <a
+              href="assets/cv.pdf"
+              download="Shimaa_Elsayed_Mansour_CV.pdf"
+              id="download-cv-btn"
+              class="btn btn-outline"
+            >
+              <svg class="btn-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span data-i18n="hero.btnCv">Download CV</span>
+            </a>
+          </div>
+
+          <div class="hero-socials" aria-label="Social Media Links">
+            <a
+              href="https://www.linkedin.com/in/shimaa-mansourr?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+              data-social="linkedin"
+              aria-label="LinkedIn Profile"
+              title="LinkedIn"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+              </svg>
+            </a>
+
+            <!-- Configure GitHub URL in js/script.js -> PORTFOLIO_CONFIG.social.github -->
+            <a
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+              data-social="github"
+              aria-label="GitHub Profile"
+              title="GitHub"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+              </svg>
+            </a>
+
+            <!-- Configure Facebook URL in js/script.js -> PORTFOLIO_CONFIG.social.facebook -->
+            <a
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+              data-social="facebook"
+              aria-label="Facebook Profile"
+              title="Facebook"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2.04c-5.5 0-10 4.49-10 10.02 0 5 3.66 9.15 8.44 9.9v-7H7.9v-2.9h2.54V9.85c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.23.19 2.23.19v2.47h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.45 2.9h-2.33v7a10 10 0 0 0 8.44-9.9c0-5.53-4.5-10.02-10-10.02z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal-up" data-delay="150">
+          <div class="profile-frame">
+            <div class="profile-glow-ring" aria-hidden="true"></div>
+            <div class="profile-orbit orbit-a" aria-hidden="true"></div>
+            <div class="profile-orbit orbit-b" aria-hidden="true"></div>
+
+            <!-- ==========================================================
+                 PROFILE IMAGE LOCATION:
+                 Place your personal photo at: assets/images/shimaa.jpg
+                 ========================================================== -->
+            <div class="profile-image-wrap" id="profile-image-wrap">
+              <img
+                src="assets/images/shimaa.jpg"
+                alt="Shimaa Elsayed Mansour"
+                class="profile-img"
+                id="profile-img"
+                width="340"
+                height="340"
+              />
+              <div class="profile-fallback" id="profile-fallback" aria-hidden="true">
+                <span class="fallback-initials">SM</span>
+                <span class="fallback-caption" data-i18n="hero.photoPlaceholder">assets/images/shimaa.jpg</span>
+              </div>
+            </div>
+
+            <div class="floating-chip chip-top" aria-hidden="true">
+              <span class="chip-icon">✦</span>
+              <span data-i18n="hero.chipAi">AI &amp; ML</span>
+            </div>
+            <div class="floating-chip chip-bottom" aria-hidden="true">
+              <span class="chip-icon">◈</span>
+              <span data-i18n="hero.chipCs">CS @ HTI</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ME SECTION ================= -->
+    <section id="about" class="about section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <h2 class="section-title" data-i18n="about.title">About Me</h2>
+          <p class="section-subtitle" data-i18n="about.subtitle">
+            AI &amp; Machine Learning Enthusiast | NTI AI Course | Python
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="glass-card about-story reveal-up tilt-card">
+            <p data-i18n="about.p1">
+              I’m a Computer Science student with a growing passion for Artificial Intelligence and Machine Learning.
+            </p>
+            <p data-i18n="about.p2">
+              My journey in technology is driven by curiosity, logical thinking, and a strong desire to turn ideas into real-world solutions.
+            </p>
+            <p data-i18n="about.p3">
+              I’m currently a second-year Computer Science student at the Higher Technological Institute (HTI), where I’m building my foundation in programming, problem-solving, and computer science fundamentals.
+            </p>
+            <p data-i18n="about.p4">
+              I believe that learning technology is not just about writing code; it’s about understanding problems, exploring different approaches, and building solutions that make a real difference.
+            </p>
+            <p data-i18n="about.p5">
+              One of my projects is Smart Waste AI, where I applied Python and Machine Learning to explore how AI can contribute to solving real-world environmental challenges.
+            </p>
+            <p data-i18n="about.p6">
+              I’m also continuously developing my knowledge through technical courses and hands-on projects, including my AI learning journey through Huawei HCIA-AI V4.0.
+            </p>
+            <p data-i18n="about.p7">
+              I’m passionate about challenging myself, exploring new technologies, and growing into a skilled AI &amp; Machine Learning professional.
+            </p>
+            <p class="about-goal" data-i18n="about.goal">
+              My goal is simple: Keep learning, keep building, and turn knowledge into impact.
+            </p>
+          </article>
+
+          <aside class="about-side reveal-up" data-delay="120">
+            <div class="glass-card interests-card tilt-card">
+              <h3 class="card-heading" data-i18n="about.interestsHeading">My technical interests include:</h3>
+              <ul class="interests-list">
+                <li>
+                  <span class="interest-bullet" aria-hidden="true"></span>
+                  <span data-i18n="about.interest1">Python &amp; C++</span>
+                </li>
+                <li>
+                  <span class="interest-bullet" aria-hidden="true"></span>
+                  <span data-i18n="about.interest2">Machine Learning</span>
+                </li>
+                <li>
+                  <span class="interest-bullet" aria-hidden="true"></span>
+                  <span data-i18n="about.interest3">Artificial Intelligence</span>
+                </li>
+                <li>
+                  <span class="interest-bullet" aria-hidden="true"></span>
+                  <span data-i18n="about.interest4">SQL &amp; Data Analysis</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="glass-card highlights-card tilt-card">
+              <div class="highlight-item">
+                <span class="highlight-label" data-i18n="about.factUniLabel">Institute</span>
+                <strong class="highlight-value" data-i18n="about.factUniValue">HTI — Computer Science</strong>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-label" data-i18n="about.factFocusLabel">Core Focus</span>
+                <strong class="highlight-value" data-i18n="about.factFocusValue">AI, ML &amp; Data Analysis</strong>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-label" data-i18n="about.factCertLabel">Certifications</span>
+                <strong class="highlight-value" data-i18n="about.factCertValue">Huawei HCIA-AI V4.0 &amp; NTI</strong>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EDUCATION SECTION ================= -->
+    <section id="education" class="education section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <h2 class="section-title" data-i18n="education.title">My Education</h2>
+        </div>
+
+        <div class="timeline reveal-up">
+          <article class="timeline-item glass-card tilt-card">
+            <div class="timeline-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+            </div>
+            <div class="timeline-body">
+              <div class="timeline-top">
+                <div>
+                  <h3 class="edu-institute" data-i18n="education.institute">
+                    Higher Technological Institute (HTI)
+                  </h3>
+                  <p class="edu-degree" data-i18n="education.degree">
+                    Bachelor’s Degree in Computer Science
+                  </p>
+                </div>
+                <span class="status-pill status-active" data-i18n="education.badge">2024 – 2028</span>
+              </div>
+
+              <div class="edu-meta-grid">
+                <div class="edu-meta-item">
+                  <span class="meta-label" data-i18n="education.levelLabel">Academic Level</span>
+                  <span class="meta-value" data-i18n="education.levelValue">Second Year</span>
+                </div>
+                <div class="edu-meta-item">
+                  <span class="meta-label" data-i18n="education.gradLabel">Expected Graduation</span>
+                  <span class="meta-value" data-i18n="education.gradValue">2028</span>
+                </div>
+                <div class="edu-meta-item">
+                  <span class="meta-label" data-i18n="education.gpaLabel">GPA</span>
+                  <span class="meta-value" data-i18n="education.gpaValue">Very Good (2.89)</span>
+                </div>
+                <div class="edu-meta-item">
+                  <span class="meta-label" data-i18n="education.locationLabel">Location</span>
+                  <span class="meta-value" data-i18n="education.locationValue">Egypt</span>
+                </div>
+              </div>
+
+              <div class="edu-interests">
+                <h4 class="edu-interests-title" data-i18n="education.interestsTitle">Relevant Interests</h4>
+                <p class="edu-interests-text" data-i18n="education.interestsText">
+                  Artificial Intelligence, Machine Learning, Data Analysis, and Software Development.
+                </p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE & TRAINING SECTION ================= -->
+    <section id="experience" class="experience section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <h2 class="section-title" data-i18n="experience.title">My Experience</h2>
+        </div>
+
+        <div class="experience-layout">
+          <!-- Subsection 1: AI & Machine Learning Projects -->
+          <div class="exp-column reveal-up">
+            <h3 class="subsection-title">
+              <span class="subsection-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                  <rect x="9" y="9" width="6" height="6"></rect>
+                  <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"></path>
+                </svg>
+              </span>
+              <span data-i18n="experience.projectsHeading">AI &amp; Machine Learning Projects</span>
+            </h3>
+
+            <div class="exp-cards">
+              <article class="glass-card exp-card tilt-card">
+                <div class="exp-card-head">
+                  <h4 class="exp-title" data-i18n="experience.p1Title">Smart Waste AI</h4>
+                  <span class="status-pill status-completed" data-i18n="status.completed">Completed</span>
+                </div>
+                <p class="exp-desc" data-i18n="experience.p1Desc">
+                  Applied Python and Machine Learning to explore AI-based solutions for environmental challenges.
+                </p>
+              </article>
+
+              <article class="glass-card exp-card tilt-card">
+                <div class="exp-card-head">
+                  <h4 class="exp-title" data-i18n="experience.p2Title">AeroPulse AI</h4>
+                  <span class="status-pill status-progress" data-i18n="status.inProgress">In Progress</span>
+                </div>
+                <ul class="exp-bullets">
+                  <li data-i18n="experience.p2Point1">
+                    Working on an aviation data analysis project focused on flight data.
+                  </li>
+                  <li data-i18n="experience.p2Point2">
+                    Exploring data analysis and Machine Learning techniques to extract insights and support predictive analysis.
+                  </li>
+                </ul>
+              </article>
+            </div>
+          </div>
+
+          <!-- Subsection 2: Technical Training -->
+          <div class="exp-column reveal-up" data-delay="120">
+            <h3 class="subsection-title">
+              <span class="subsection-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="8" r="6"></circle>
+                  <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+                </svg>
+              </span>
+              <span data-i18n="experience.trainingHeading">Technical Training</span>
+            </h3>
+
+            <div class="exp-cards">
+              <article class="glass-card training-card tilt-card">
+                <div class="training-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                    <path d="M2 17l10 5 10-5"></path>
+                    <path d="M2 12l10 5 10-5"></path>
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="exp-title" data-i18n="experience.t1Title">HCIA-AI V4.0 – Huawei</h4>
+                  <p class="exp-desc" data-i18n="experience.t1Desc">
+                    Huawei Certified ICT Associate – Artificial Intelligence foundational training program.
+                  </p>
+                </div>
+              </article>
+
+              <article class="glass-card training-card tilt-card">
+                <div class="training-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 3a7 7 0 0 0-7 7c0 2.38 1.19 4.47 3 5.74V17a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-1.26c1.81-1.27 3-3.36 3-5.74a7 7 0 0 0-7-7z"></path>
+                    <path d="M9 21h6"></path>
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="exp-title" data-i18n="experience.t2Title">Machine Learning for Data Analysis – NTI</h4>
+                  <p class="exp-desc" data-i18n="experience.t2Desc">
+                    National Telecommunication Institute (NTI) 120-hour hands-on training program in machine learning for data analysis.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MY SKILLS SECTION ================= -->
+    <section id="skills" class="skills section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <h2 class="section-title" data-i18n="skills.title">My Skills</h2>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Category 1: Programming Languages -->
+          <article class="glass-card skill-category-card reveal-up tilt-card">
+            <div class="skill-cat-header">
+              <span class="skill-cat-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </span>
+              <h3 class="skill-cat-title" data-i18n="skills.cat1">Programming Languages</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <div class="skill-row">
+                  <span class="skill-name" data-i18n="skills.python">Python</span>
+                  <span class="skill-signal" aria-hidden="true"><span></span><span></span><span></span></span>
+                </div>
+                <div class="skill-bar" aria-hidden="true"><span class="skill-bar-fill"></span></div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-row">
+                  <span class="skill-name" data-i18n="skills.cpp">C++</span>
+                  <span class="skill-signal" aria-hidden="true"><span></span><span></span><span></span></span>
+                </div>
+                <div class="skill-bar" aria-hidden="true"><span class="skill-bar-fill"></span></div>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Category 2: AI & Machine Learning -->
+          <article class="glass-card skill-category-card reveal-up tilt-card" data-delay="80">
+            <div class="skill-cat-header">
+              <span class="skill-cat-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2a4 4 0 0 0-4 4v1a3 3 0 0 0-3 3v1a3 3 0 0 0 3 3v2a4 4 0 0 0 8 0v-2a3 3 0 0 0 3-3v-1a3 3 0 0 0-3-3V6a4 4 0 0 0-4-4z"></path>
+                  <path d="M9 10h.01M15 10h.01M9.5 14a3.5 3.5 0 0 0 5 0"></path>
+                </svg>
+              </span>
+              <h3 class="skill-cat-title" data-i18n="skills.cat2">AI &amp; Machine Learning</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <div class="skill-row">
+                  <span class="skill-name" data-i18n="skills.ml">Machine Learning</span>
+                  <span class="skill-signal" aria-hidden="true"><span></span><span></span><span></span></span>
+                </div>
+                <div class="skill-bar" aria-hidden="true"><span class="skill-bar-fill"></span></div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-row">
+                  <span class="skill-name" data-i18n="skills.ai">Artificial Intelligence</span>
+                  <span class="skill-signal" aria-hidden="true"><span></span><span></span><span></span></span>
+                </div>
+                <div class="skill-bar" aria-hidden="true"><span class="skill-bar-fill"></span></div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-row">
+                  <span class="skill-name" data-i18n="skills.sklearn">Scikit-learn</span>
+                  <span class="skill-signal" aria-hidden="true"><span></span><span></span><span></span></span>
+                </div>
+                <div class="skill-bar" aria-hidden="true"><span class="skill-bar-fill"></span></div>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Category 3: Data Analysis -->
+          <article class="glass-card skill-category-card reveal-up tilt-card" data-delay="160">
+            <div class="skill-cat-header">
+              <span class="skill-cat-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 3v18h18"></path>
+                  <path d="m19 9-5 5-4-4-3 3"></path>
+                </svg>
+              </span>
+              <h3 class="skill-cat-title" data-i18n="skills.cat3">Data Analysis</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <div class="skill-row">
+                  <span class="skill-name" data-i18n="skills.sql">SQL</span>
+                  <span class="skill-signal" aria-hidden="true"><span></span><span></span><span></span></span>
+                </div>
+                <div class="skill-bar" aria-hidden="true"><span class="skill-bar-fill"></span></div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-row">
+                  <span class="skill-name" data-i18n="skills.pandas">Pandas</span>
+                  <span class="skill-signal" aria-hidden="true"><span></span><span></span><span></span></span>
+                </div>
+                <div class="skill-bar" aria-hidden="true"><span class="skill-bar-fill"></span></div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-row">
+                  <span class="skill-name" data-i18n="skills.numpy">NumPy</span>
+                  <span class="skill-signal" aria-hidden="true"><span></span><span></span><span></span></span>
+                </div>
+                <div class="skill-bar" aria-hidden="true"><span class="skill-bar-fill"></span></div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-row">
+                  <span class="skill-name" data-i18n="skills.matplotlib">Matplotlib</span>
+                  <span class="skill-signal" aria-hidden="true"><span></span><span></span><span></span></span>
+                </div>
+                <div class="skill-bar" aria-hidden="true"><span class="skill-bar-fill"></span></div>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Category 4: Core Skills -->
+          <article class="glass-card skill-category-card reveal-up tilt-card" data-delay="240">
+            <div class="skill-cat-header">
+              <span class="skill-cat-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="M12 16v-4M12 8h.01"></path>
+                </svg>
+              </span>
+              <h3 class="skill-cat-title" data-i18n="skills.cat4">Core Skills</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <div class="skill-row">
+                  <span class="skill-name" data-i18n="skills.problemSolving">Problem Solving</span>
+                  <span class="skill-signal" aria-hidden="true"><span></span><span></span><span></span></span>
+                </div>
+                <div class="skill-bar" aria-hidden="true"><span class="skill-bar-fill"></span></div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-row">
+                  <span class="skill-name" data-i18n="skills.logicalThinking">Logical Thinking</span>
+                  <span class="skill-signal" aria-hidden="true"><span></span><span></span><span></span></span>
+                </div>
+                <div class="skill-bar" aria-hidden="true"><span class="skill-bar-fill"></span></div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-row">
+                  <span class="skill-name" data-i18n="skills.dataAnalysisCore">Data Analysis</span>
+                  <span class="skill-signal" aria-hidden="true"><span></span><span></span><span></span></span>
+                </div>
+                <div class="skill-bar" aria-hidden="true"><span class="skill-bar-fill"></span></div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-row">
+                  <span class="skill-name" data-i18n="skills.criticalThinking">Critical Thinking</span>
+                  <span class="skill-signal" aria-hidden="true"><span></span><span></span><span></span></span>
+                </div>
+                <div class="skill-bar" aria-hidden="true"><span class="skill-bar-fill"></span></div>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FEATURED PROJECTS SECTION ================= -->
+    <section id="projects" class="projects section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <h2 class="section-title" data-i18n="projects.title">Featured Projects</h2>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Smart Waste AI -->
+          <article class="project-card glass-card reveal-up tilt-card">
+            <div class="project-media">
+              <img
+                src="assets/images/smart-waste-ai.jpg"
+                alt="Smart Waste AI project visualization"
+                loading="lazy"
+                width="640"
+                height="360"
+              />
+              <span class="status-pill status-completed project-status-badge" data-i18n="status.completed">
+                Completed
+              </span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title" data-i18n="projects.p1Title">Smart Waste AI</h3>
+              <p class="project-desc" data-i18n="projects.p1Desc">
+                A Machine Learning project using Python to explore intelligent solutions for waste management and environmental challenges.
+              </p>
+              <div class="project-tech" aria-label="Technologies used">
+                <span class="tech-tag" data-i18n="tech.python">Python</span>
+                <span class="tech-tag" data-i18n="tech.ml">Machine Learning</span>
+              </div>
+              <!-- Configure URLs in js/script.js -> PORTFOLIO_CONFIG.projects.smartWaste -->
+              <div class="project-actions" data-project-actions="smartWaste">
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary btn-sm"
+                  data-project="smartWaste"
+                  data-link-type="live"
+                  hidden
+                >
+                  <span data-i18n="projects.viewBtn">View Project</span>
+                </a>
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-outline btn-sm"
+                  data-project="smartWaste"
+                  data-link-type="github"
+                  hidden
+                >
+                  <span data-i18n="projects.githubBtn">GitHub</span>
+                </a>
+                <span class="project-links-note" data-project-note="smartWaste" data-i18n="projects.linksPending">
+                  Repository &amp; demo links will be added soon.
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: AeroPulse AI -->
+          <article class="project-card glass-card reveal-up tilt-card" data-delay="120">
+            <div class="project-media">
+              <img
+                src="assets/images/aeropulse-ai.jpg"
+                alt="AeroPulse AI aviation data analysis project visualization"
+                loading="lazy"
+                width="640"
+                height="360"
+              />
+              <span class="status-pill status-progress project-status-badge" data-i18n="status.inProgress">
+                In Progress
+              </span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title" data-i18n="projects.p2Title">AeroPulse AI</h3>
+              <p class="project-desc" data-i18n="projects.p2Desc">
+                An aviation data analysis project focused on flight data, extracting useful insights, and exploring predictive analysis using Machine Learning.
+              </p>
+              <div class="project-tech" aria-label="Technologies used">
+                <span class="tech-tag" data-i18n="tech.python">Python</span>
+                <span class="tech-tag" data-i18n="tech.dataAnalysis">Data Analysis</span>
+                <span class="tech-tag" data-i18n="tech.ml">Machine Learning</span>
+              </div>
+              <!-- Configure URLs in js/script.js -> PORTFOLIO_CONFIG.projects.aeroPulse -->
+              <div class="project-actions" data-project-actions="aeroPulse">
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary btn-sm"
+                  data-project="aeroPulse"
+                  data-link-type="live"
+                  hidden
+                >
+                  <span data-i18n="projects.viewBtn">View Project</span>
+                </a>
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-outline btn-sm"
+                  data-project="aeroPulse"
+                  data-link-type="github"
+                  hidden
+                >
+                  <span data-i18n="projects.githubBtn">GitHub</span>
+                </a>
+                <span class="project-links-note" data-project-note="aeroPulse" data-i18n="projects.linksPending">
+                  Repository &amp; demo links will be added soon.
+                </span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SERVICES SECTION ================= -->
+    <section id="services" class="services section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <h2 class="section-title" data-i18n="services.title">My Services</h2>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service 1 -->
+          <article class="glass-card service-card reveal-up tilt-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 21H4.6c-.56 0-.84 0-1.054-.109a1 1 0 0 1-.437-.437C3 20.24 3 19.96 3 19.4V3"></path>
+                <path d="m7 14 4-4 4 4 6-6"></path>
+              </svg>
+            </div>
+            <h3 class="service-title" data-i18n="services.s1Title">Data Analysis</h3>
+            <p class="service-desc" data-i18n="services.s1Desc">
+              Analyzing datasets, cleaning data, and extracting meaningful insights to support better decisions.
+            </p>
+          </article>
+
+          <!-- Service 2 -->
+          <article class="glass-card service-card reveal-up tilt-card" data-delay="60">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="6" cy="6" r="3"></circle>
+                <circle cx="18" cy="6" r="3"></circle>
+                <circle cx="12" cy="18" r="3"></circle>
+                <path d="M8.5 7.5 11 15M15.5 7.5 13 15M9 6h6"></path>
+              </svg>
+            </div>
+            <h3 class="service-title" data-i18n="services.s2Title">Machine Learning</h3>
+            <p class="service-desc" data-i18n="services.s2Desc">
+              Building and evaluating basic Machine Learning models to solve real-world problems.
+            </p>
+          </article>
+
+          <!-- Service 3 -->
+          <article class="glass-card service-card reveal-up tilt-card" data-delay="120">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 3v18h18"></path>
+                <rect x="7" y="10" width="3" height="7" rx="1"></rect>
+                <rect x="12" y="6" width="3" height="11" rx="1"></rect>
+                <rect x="17" y="13" width="3" height="4" rx="1"></rect>
+              </svg>
+            </div>
+            <h3 class="service-title" data-i18n="services.s3Title">Data Visualization</h3>
+            <p class="service-desc" data-i18n="services.s3Desc">
+              Creating clear and informative visualizations to understand data and discover patterns.
+            </p>
+          </article>
+
+          <!-- Service 4 -->
+          <article class="glass-card service-card reveal-up tilt-card" data-delay="180">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+                <path d="m7 9 3 3-3 3M13 15h4"></path>
+              </svg>
+            </div>
+            <h3 class="service-title" data-i18n="services.s4Title">Python Development</h3>
+            <p class="service-desc" data-i18n="services.s4Desc">
+              Writing Python scripts to automate tasks and handle data efficiently.
+            </p>
+          </article>
+
+          <!-- Service 5 -->
+          <article class="glass-card service-card reveal-up tilt-card" data-delay="240">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"></path>
+                <circle cx="12" cy="12" r="3"></circle>
+              </svg>
+            </div>
+            <h3 class="service-title" data-i18n="services.s5Title">AI Solutions</h3>
+            <p class="service-desc" data-i18n="services.s5Desc">
+              Exploring and developing AI-powered solutions for practical challenges.
+            </p>
+          </article>
+
+          <!-- Service 6 -->
+          <article class="glass-card service-card reveal-up tilt-card" data-delay="300">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path>
+              </svg>
+            </div>
+            <h3 class="service-title" data-i18n="services.s6Title">SQL &amp; Database Management</h3>
+            <p class="service-desc" data-i18n="services.s6Desc">
+              Working with databases, writing SQL queries, and retrieving useful information.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FEEDBACK / TESTIMONIALS SECTION ================= -->
+    <section id="feedback" class="feedback section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <h2 class="section-title" data-i18n="feedback.title">What People Say</h2>
+        </div>
+
+        <div class="feedback-layout">
+          <form id="feedback-form" class="glass-card feedback-form reveal-up" novalidate>
+            <h3 class="card-heading" data-i18n="feedback.formTitle">Leave Your Feedback</h3>
+
+            <div class="form-group">
+              <label for="feedback-name" data-i18n="feedback.nameLabel">Your Name</label>
+              <input
+                type="text"
+                id="feedback-name"
+                name="name"
+                maxlength="80"
+                autocomplete="name"
+                placeholder="Enter your name"
+                data-i18n-placeholder="feedback.namePlaceholder"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="feedback-message" data-i18n="feedback.messageLabel">Your Feedback</label>
+              <textarea
+                id="feedback-message"
+                name="message"
+                rows="4"
+                maxlength="500"
+                placeholder="Share your thoughts..."
+                data-i18n-placeholder="feedback.messagePlaceholder"
+                required
+              ></textarea>
+            </div>
+
+            <div
+              id="feedback-status"
+              class="form-status"
+              role="status"
+              aria-live="polite"
+            ></div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              <span data-i18n="feedback.submitBtn">Submit Feedback</span>
+            </button>
+
+            <p class="storage-disclosure" data-i18n="feedback.localNote">
+              Note: Submitted feedback is saved locally in your browser (localStorage) for preview purposes and is not sent to a remote server or visible to other visitors.
+            </p>
+          </form>
+
+          <div class="feedback-showcase reveal-up" data-delay="120">
+            <div id="feedback-list" class="feedback-list" aria-live="polite"></div>
+            <div id="feedback-empty" class="glass-card feedback-empty">
+              <p data-i18n="feedback.empty">
+                No feedback submitted in this browser yet. Be the first to leave a note!
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT SECTION ================= -->
+    <section id="contact" class="contact section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <h2 class="section-title" data-i18n="contact.headline">Let’s Connect!</h2>
+          <p class="section-subtitle" data-i18n="contact.description">
+            I’m always open to new opportunities, collaborations, and exciting challenges in AI &amp; Machine Learning.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Gmail -->
+          <article class="glass-card contact-card reveal-up tilt-card">
+            <div class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+            </div>
+            <h3 class="contact-title" data-i18n="contact.gmailTitle">Gmail</h3>
+            <p class="contact-value">ss9529900@gmail.com</p>
+            <p class="contact-desc" data-i18n="contact.gmailDesc">Send me an email anytime.</p>
+            <a href="mailto:ss9529900@gmail.com" class="btn btn-primary btn-sm">
+              <span data-i18n="contact.sendEmailBtn">Send Email</span>
+            </a>
+          </article>
+
+          <!-- WhatsApp -->
+          <article class="glass-card contact-card reveal-up tilt-card" data-delay="80">
+            <div class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+              </svg>
+            </div>
+            <h3 class="contact-title" data-i18n="contact.whatsappTitle">WhatsApp</h3>
+            <p class="contact-value" dir="ltr">+20 1270608185</p>
+            <p class="contact-desc" data-i18n="contact.whatsappDesc">Quick replies on WhatsApp.</p>
+            <a
+              href="https://wa.me/201270608185"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary btn-sm"
+            >
+              <span data-i18n="contact.messageMeBtn">Message Me</span>
+            </a>
+          </article>
+
+          <!-- LinkedIn -->
+          <article class="glass-card contact-card reveal-up tilt-card" data-delay="160">
+            <div class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+              </svg>
+            </div>
+            <h3 class="contact-title" data-i18n="contact.linkedinTitle">LinkedIn</h3>
+            <p class="contact-value" data-i18n="contact.linkedinHandle">Shimaa Elsayed Mansour</p>
+            <p class="contact-desc" data-i18n="contact.linkedinDesc">Connect with me professionally.</p>
+            <a
+              href="https://www.linkedin.com/in/shimaa-mansourr?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline btn-sm"
+            >
+              <span data-i18n="contact.linkedinBtn">Visit LinkedIn</span>
+            </a>
+          </article>
+
+          <!-- Location -->
+          <article class="glass-card contact-card reveal-up tilt-card" data-delay="240">
+            <div class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <h3 class="contact-title" data-i18n="contact.locationTitle">Location</h3>
+            <p class="contact-value" data-i18n="contact.locationValue">Egypt</p>
+            <p class="contact-desc" data-i18n="contact.locationDesc">Available for remote &amp; local collaborations.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <h2 class="footer-name" data-i18n="footer.name">Shimaa Elsayed Mansour</h2>
+        <p class="footer-role" data-i18n="footer.role">AI &amp; Machine Learning Enthusiast</p>
+      </div>
+
+      <div class="footer-socials" aria-label="Footer Social Media Links">
+        <a
+          href="https://www.linkedin.com/in/shimaa-mansourr?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-link"
+          data-social="linkedin"
+          aria-label="LinkedIn"
+          title="LinkedIn"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+          </svg>
+        </a>
+        <a
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-link"
+          data-social="github"
+          aria-label="GitHub"
+          title="GitHub"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+          </svg>
+        </a>
+        <a
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-link"
+          data-social="facebook"
+          aria-label="Facebook"
+          title="Facebook"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2.04c-5.5 0-10 4.49-10 10.02 0 5 3.66 9.15 8.44 9.9v-7H7.9v-2.9h2.54V9.85c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.23.19 2.23.19v2.47h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.45 2.9h-2.33v7a10 10 0 0 0 8.44-9.9c0-5.53-4.5-10.02-10-10.02z"/>
+          </svg>
+        </a>
+      </div>
+
+      <button type="button" id="back-to-top" class="btn btn-outline btn-sm back-to-top">
+        <svg class="btn-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m18 15-6-6-6 6"></path>
+        </svg>
+        <span data-i18n="footer.backToTop">Back to Top</span>
+      </button>
+    </div>
+
+    <div class="footer-bottom">
+      <p data-i18n="footer.copyright">© 2026 Shimaa Elsayed Mansour. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Toast Notification Container -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
